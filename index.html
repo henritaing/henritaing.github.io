@@ -3,13 +3,26 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Henri Taing – Portfolio</title>
+  <title>Henri Taing – Implementation Lead &amp; Builder (Data, AI)</title>
+  <meta name="description" content="Henri Taing builds things people use: LIMS and Veeva rollouts at Recipharm by day, data and AI side projects and a tech nonprofit on the side." />
+  <link rel="canonical" href="https://henritaing.github.io/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Henri Taing – Implementation Lead &amp; Builder" />
+  <meta property="og:description" content="Enterprise rollouts by day. Data and AI side projects, and a tech nonprofit, on the side." />
+  <meta property="og:image" content="https://henritaing.github.io/images/cooccurrence.png" />
+  <meta property="og:url" content="https://henritaing.github.io/" />
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Henri Taing",
+   "jobTitle":"Implementation Lead","worksFor":{"@type":"Organization","name":"Recipharm"},
+   "alumniOf":"Centrale Méditerranée","url":"https://henritaing.github.io/",
+   "sameAs":["https://www.linkedin.com/in/henri-taing-088a11219/","https://github.com/henritaing"]}
+  </script>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <nav class="navbar">
     <div class="nav-content">
-      <span class="logo">HT</span>
+      <a href="/" class="logo">HT</a>
       <div class="nav-links">
         <a href="resume.html" class="resume-btn">Resume</a>
       </div>
@@ -18,9 +31,10 @@
 
   <main class="container">
     <section class="intro">
-      <h1 class="fade-in step-1">Hi, I'm Henri</h1>
-      <p class="fade-in step-2">Solutions Engineer passionate about building smart and simple solutions.</p>
-      <div class="socials fade-in step-3">
+      <h1>Henri Taing</h1>
+      <p>I build things people actually use. By day, I lead LIMS and Veeva rollouts at Recipharm. On the side, I ship data and AI projects and run BuildIn, a nonprofit that builds tech for rural organisations.</p>
+      <div class="socials">
+        <a href="mailto:henri.taing.pro@gmail.com">Email</a>
         <a href="https://github.com/henritaing" target="_blank" rel="noopener">GitHub</a>
         <a href="https://www.linkedin.com/in/henri-taing-088a11219/" target="_blank" rel="noopener">LinkedIn</a>
       </div>
@@ -30,42 +44,42 @@
 
       <article class="project-row reverse">
         <div class="project-text">
-          <h2>Buildin - A website for my associatione</h2>
-          <h3>HTML / CSS deployed on Cloudfare</h3>
-          <p>Simple website for my association to expose our projects portfolio. Hope to get more new projects next year! You can check it out at <a href="https://buildinasso.org" target="_blank" rel="noopener">buildinasso.org</a>.</p>
-          <p>Code on the association's <a href="https://github.com/buildinasso/site" target="_blank" rel="noopener">GitHub</a>.</p>
+          <h2>Matignon-LSF – A dataset of sign language interpreters</h2>
+          <h3>Python, OpenCV, yt-dlp</h3>
+          <p>I started by asking why sign language translation still doesn't work well. That led me to add interpreter labels to Matignon-LSF, a French Sign Language research corpus: 37 hours of video split into 242 interpreter turns, with 47/48 agreement from a second annotator. I also built a detector that finds interpreter handoffs automatically, and presented the results to the corpus researchers.</p>
+          <p>Thanks to Clément, Yanis and Julie for their time and guidance. <a href="https://github.com/henritaing/matignon-interpreters-public" target="_blank" rel="noopener">Code on GitHub</a>.</p>
         </div>
-        <img src="images/buildin_hero.png" alt="Hero section image for the Buildin website" />
+        <img src="images/cooccurrence.png" width="1150" height="900" alt="Network graph of the interpreters annotated in the Matignon-LSF corpus" />
       </article>
 
       <article class="project-row">
         <div class="project-text">
-          <h2>Annotating Interpreters - Matignon Interpreters</h2>
-          <h3>Python</h3>
-          <p>Started by looking into why Sign Language Translation hasn't been successful, ended up presenting annotations and the additional insights provided on the corpus Matignon-LSF to its researchers. I'd like to thank again Clement, Yanis & Julie for their time and guidance.</p>
-          <p>You can find the repo <a href="https://github.com/henritaing/matignon-interpreters-public" target="_blank" rel="noopener">here</a>.</p>
+          <h2>BuildIn – A nonprofit that runs tech hackathons</h2>
+          <h3>Founder · HTML / CSS on Cloudflare</h3>
+          <p>I founded BuildIn to bring volunteers together at hackathons and build useful tools for local associations and rural organisations. I run the projects and built the website that shows our portfolio. See it at <a href="https://buildinasso.org" target="_blank" rel="noopener">buildinasso.org</a>.</p>
+          <p><a href="https://github.com/buildinasso/site" target="_blank" rel="noopener">Code on GitHub</a>.</p>
         </div>
-        <img src="images/cooccurrence.png" alt="Graph chart showing the distribution of annotated interpreters for the Matignon-LSF corpus" />
+        <img src="images/buildin_hero.png" width="1377" height="665" loading="lazy" alt="Home page of the BuildIn nonprofit website" />
       </article>
 
       <article class="project-row reverse">
         <div class="project-text">
           <h2>Machine Learning for Finance</h2>
-          <h3>Python (Scikit-learn, Pandas)</h3>
-          <p>Applied ML concepts to CAC40 stocks, inspired by <a href="https://www.youtube.com/watch?v=9Y3yaoi9rUQ" target="_blank" rel="noopener">this algorithmic trading course</a>. A practical way to learn financial indicators, data preprocessing, and modeling — and a step toward a more quantitative view of my own portfolio.</p>
-          <p>Code on <a href="https://github.com/henritaing/mlforfinance" target="_blank" rel="noopener">GitHub</a>.</p>
+          <h3>Python (scikit-learn, pandas, yfinance)</h3>
+          <p>I applied ML to CAC 40 stocks, inspired by <a href="https://www.youtube.com/watch?v=9Y3yaoi9rUQ" target="_blank" rel="noopener">this algorithmic trading course</a>. It was a hands-on way to learn technical indicators, preprocessing and modelling, and to take a more quantitative look at my own portfolio.</p>
+          <p><a href="https://github.com/henritaing/mlforfinance" target="_blank" rel="noopener">Code on GitHub</a>.</p>
         </div>
-        <img src="images/tp_comparison_chart.png" alt="Comparison chart of ML model predictions on CAC40 stocks" />
+        <img src="images/tp_comparison_chart.png" width="1248" height="550" loading="lazy" alt="Chart comparing portfolio and CAC 40 monthly momentum" />
       </article>
 
       <article class="project-row">
         <div class="project-text">
-          <h2>Speed Dating - Data Analysis</h2>
-          <h3>Python (Numpy, Pandas, Matplotlib, Plotly)</h3>
-          <p>Answering my intrusive thoughts on what really matters in dating. Project done during the Data Science course at Centrale Méditerranée.</p>
-          <p>Repo link <a href="https://github.com/henritaing/speed-dating" target="_blank" rel="noopener">here</a>.</p>
+          <h2>Speed Dating – Data Analysis</h2>
+          <h3>Python (NumPy, pandas, Matplotlib, Plotly)</h3>
+          <p>Answering my intrusive thoughts on what really matters in dating. Done during the Data Science course at Centrale Méditerranée.</p>
+          <p><a href="https://github.com/henritaing/speed-dating" target="_blank" rel="noopener">Code on GitHub</a>.</p>
         </div>
-        <img src="images/dataviz.png" alt="Data visualization of speed dating results" />
+        <img src="images/dataviz.png" width="745" height="432" loading="lazy" alt="Data visualisation of speed dating results" />
       </article>
 
     </section>
