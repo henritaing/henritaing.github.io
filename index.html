@@ -42,44 +42,102 @@
 
     <section class="projects">
 
-      <article class="project-row reverse">
-        <div class="project-text">
+      <article class="card">
+        <div class="card-text">
+          <h2>rag-gxp – A minimal RAG over EU GMP Annex 11</h2>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">Docling</span>
+            <span class="tag">sentence-transformers</span>
+            <span class="tag">Groq</span>
+          </div>
+          <p>I built a minimal RAG system over EU GMP Annex 11, the EU regulation for computerised systems in pharma manufacturing, to understand how retrieval-augmented generation works under the hood, after using it at work via Claude and Copilot. The pipeline goes from PDF parsing (Docling) to structure-aware chunking, sentence-transformer embeddings, flat cosine search, and generation via Groq with Qwen 3.</p>
+          <p>I also wrote an eval set of 25 questions and used LLM-as-judge to score the answers. Key lesson: out-of-scope questions matter most, a RAG that confidently answers things the document doesn't cover is a compliance risk. <a href="https://github.com/henritaing/rag-gxp" target="_blank" rel="noopener">Code on GitHub</a>.</p>
+        </div>
+      </article>
+
+
+      <article class="card">
+        <div class="card-text">
           <h2>Matignon-LSF – A dataset of sign language interpreters</h2>
-          <h3>Python, OpenCV, yt-dlp</h3>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">OpenCV</span>
+            <span class="tag">yt-dlp</span>
+          </div>
           <p>I started by asking why sign language translation still doesn't work well. That led me to add interpreter labels to Matignon-LSF, a French Sign Language research corpus: 37 hours of video split into 242 interpreter turns, with 47/48 agreement from a second annotator. I also built a detector that finds interpreter handoffs automatically, and presented the results to the corpus researchers.</p>
           <p>Thanks to Clément, Yanis and Julie for their time and guidance. <a href="https://github.com/henritaing/matignon-interpreters-public" target="_blank" rel="noopener">Code on GitHub</a>.</p>
         </div>
-        <img src="images/cooccurrence.png" width="1150" height="900" alt="Network graph of the interpreters annotated in the Matignon-LSF corpus" />
+        <div class="card-img">
+          <img src="images/cooccurrence.png" width="1150" height="900" alt="Network graph of the interpreters annotated in the Matignon-LSF corpus" />
+        </div>
       </article>
 
-      <article class="project-row">
-        <div class="project-text">
+      <article class="card">
+        <div class="card-text">
           <h2>BuildIn – A nonprofit that runs tech hackathons</h2>
-          <h3>Founder · HTML / CSS on Cloudflare</h3>
+          <div class="tags">
+            <span class="tag">Founder</span>
+            <span class="tag">HTML / CSS</span>
+            <span class="tag">Cloudflare</span>
+          </div>
           <p>I founded BuildIn to bring volunteers together at hackathons and build useful tools for local associations and rural organisations. I run the projects and built the website that shows our portfolio. See it at <a href="https://buildinasso.org" target="_blank" rel="noopener">buildinasso.org</a>.</p>
           <p><a href="https://github.com/buildinasso/site" target="_blank" rel="noopener">Code on GitHub</a>.</p>
         </div>
-        <img src="images/buildin_hero.png" width="1377" height="665" loading="lazy" alt="Home page of the BuildIn nonprofit website" />
+        <div class="card-img">
+          <img src="images/buildin_hero.png" width="1377" height="665" loading="lazy" alt="Home page of the BuildIn nonprofit website" />
+        </div>
       </article>
 
-      <article class="project-row reverse">
-        <div class="project-text">
+      <article class="card">
+        <div class="card-text">
           <h2>Machine Learning for Finance</h2>
-          <h3>Python (scikit-learn, pandas, yfinance)</h3>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">scikit-learn</span>
+            <span class="tag">pandas</span>
+            <span class="tag">yfinance</span>
+          </div>
           <p>I applied ML to CAC 40 stocks, inspired by <a href="https://www.youtube.com/watch?v=9Y3yaoi9rUQ" target="_blank" rel="noopener">this algorithmic trading course</a>. It was a hands-on way to learn technical indicators, preprocessing and modelling, and to take a more quantitative look at my own portfolio.</p>
           <p><a href="https://github.com/henritaing/mlforfinance" target="_blank" rel="noopener">Code on GitHub</a>.</p>
         </div>
-        <img src="images/tp_comparison_chart.png" width="1248" height="550" loading="lazy" alt="Chart comparing portfolio and CAC 40 monthly momentum" />
+        <div class="card-img">
+          <img src="images/tp_comparison_chart.png" width="1248" height="550" loading="lazy" alt="Chart comparing portfolio and CAC 40 monthly momentum" />
+        </div>
       </article>
 
-      <article class="project-row">
-        <div class="project-text">
+      <article class="card">
+        <div class="card-text">
           <h2>Speed Dating – Data Analysis</h2>
-          <h3>Python (NumPy, pandas, Matplotlib, Plotly)</h3>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">NumPy</span>
+            <span class="tag">pandas</span>
+            <span class="tag">Plotly</span>
+          </div>
           <p>Answering my intrusive thoughts on what really matters in dating. Done during the Data Science course at Centrale Méditerranée.</p>
           <p><a href="https://github.com/henritaing/speed-dating" target="_blank" rel="noopener">Code on GitHub</a>.</p>
         </div>
-        <img src="images/dataviz.png" width="745" height="432" loading="lazy" alt="Data visualisation of speed dating results" />
+        <div class="card-img">
+          <img src="images/dataviz.png" width="745" height="432" loading="lazy" alt="Data visualisation of speed dating results" />
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-text">
+          <h2>For How Much? – A party game built in 48 hours</h2>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">FastAPI</span>
+            <span class="tag">React Native</span>
+            <span class="tag">Expo</span>
+          </div>
+          <p>Three friends, one weekend, Chartres. We wanted to actually ship something, so we built For How Much? — a party game where you name your price on ridiculous hypotheticals. One phone gets passed around; everyone answers anonymously, the round shows the group average, and whoever drifts furthest from it gets called out. 282 questions across 20 categories, generated with ChatGPT. The first time I'd touched mobile in about ten years.</p>
+          <p><a href="https://clementw168.github.io/2025/05/18/for-how-much/" target="_blank" rel="noopener">Read the write-up</a>.</p>
+        </div>
+        <div class="card-img">
+          <img src="images/for_how_much.png" loading="lazy" alt="Screenshot of the For How Much? app showing a question card with a price slider" />
+        </div>
       </article>
 
     </section>

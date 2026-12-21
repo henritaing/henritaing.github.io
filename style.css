@@ -34,7 +34,7 @@ img { max-width: 100%; height: auto; display: block; }
 }
 
 .nav-content {
-  max-width: 900px; /* aligned with .container */
+  max-width: 900px;
   margin: auto;
   padding: 1.5rem 2rem;
   display: flex;
@@ -57,7 +57,7 @@ img { max-width: 100%; height: auto; display: block; }
 .resume-btn:hover { background: var(--text); color: #fff; }
 
 /* Intro */
-.intro { margin-bottom: 5rem; }
+.intro { margin-bottom: 4rem; }
 .intro h1 { font-size: 3.5rem; letter-spacing: -1px; margin-bottom: 0.5rem; }
 .intro p { font-size: 1.3rem; color: var(--subtext); max-width: 640px; }
 
@@ -65,33 +65,43 @@ img { max-width: 100%; height: auto; display: block; }
 .socials a { color: var(--accent); text-decoration: none; font-weight: 600; }
 .socials a:hover { text-decoration: underline; }
 
-/* Projects: one column, text then image */
-.project-row,
-.project-row.reverse {
+/* Project cards */
+.projects { display: flex; flex-direction: column; gap: 1.5rem; margin-bottom: 4rem; }
+
+.card {
   display: flex;
-  flex-direction: column;
-  gap: 1.5rem;
-  margin-bottom: 5rem;
+  gap: 2rem;
+  padding: 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
 }
 
-.project-text h2 { font-size: 1.5rem; margin-bottom: 0.25rem; }
-.project-text h3 { font-size: 0.95rem; color: var(--subtext); margin-bottom: 1rem; font-weight: 500; }
-.project-text p { margin-bottom: 0.75rem; max-width: 65ch; }
-.project-text a { color: var(--accent); text-decoration: none; font-weight: 600; }
-.project-text a:hover { text-decoration: underline; }
+.card-text { flex: 2; min-width: 0; }
+.card-text h2 { font-size: 1.4rem; margin-bottom: 0.5rem; }
+.card-text p { margin-bottom: 0.75rem; }
+.card-text a { color: var(--accent); text-decoration: none; font-weight: 600; }
+.card-text a:hover { text-decoration: underline; }
 
-.project-row > img,
-.project-gallery img {
+.tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.75rem; }
+.tag {
+  font-size: 0.75rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 4px;
+  background: #f0f4f8;
+  color: var(--subtext);
+  font-weight: 500;
+}
+
+.card-img { flex: 1; min-width: 0; align-self: flex-start; }
+.card-img img {
   width: 100%;
-  border-radius: 8px;
+  border-radius: 6px;
   border: 1px solid var(--border);
 }
 
-/* Multi-image gallery */
-.project-gallery { display: grid; gap: 1rem; }
-
-/* Mobile */
-@media (max-width: 850px) {
+@media (max-width: 700px) {
   .intro h1 { font-size: 2.5rem; }
   .intro p { font-size: 1.15rem; }
+  .card { flex-direction: column; }
+  .card-img { order: -1; }
 }
